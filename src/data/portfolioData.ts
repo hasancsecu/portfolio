@@ -589,6 +589,28 @@ export const projects = [
   },
   {
     id: 8,
+    title: "ERP",
+    subtitle: "Full-Stack Enterprise Resource Planning & Operations Platform",
+    date: "Dec 2026 – Present",
+    description:
+      "A comprehensive full-stack Enterprise Resource Planning (ERP) web application built with Next.js, Prisma ORM, and PostgreSQL. Features robust authentication and role-based authorization (RBAC), modular business workflow management, centralized data operations, and real-time enterprise resource tracking.",
+    image:
+      "https://github.com/hasancsecu/portfolio/blob/main/src/images/erp.png?raw=true",
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Prisma ORM",
+      "Authentication",
+      "Role-Based Authorization",
+      "Tailwind CSS",
+    ],
+    category: "fullstack",
+    featured: true,
+    stats: "Full-Stack ERP & RBAC",
+  },
+  {
+    id: 9,
     title: "United Garments Manufacturing",
     subtitle: "Industrial Order Management & Export Catalog Platform",
     date: "Feb 2022 – Oct 2022",
@@ -603,7 +625,7 @@ export const projects = [
     webapp: "https://www.unitedgarmentsmanufacturing.com/",
   },
   {
-    id: 9,
+    id: 10,
     title: "Hadith Webview & Search Engine",
     subtitle: "High-Performance Mobile Webview & Query Index",
     date: "Jan 2022 – Jun 2022",
@@ -625,7 +647,7 @@ export const projects = [
     webapp: "https://hadith.muslimbangla.com/?theme=dark",
   },
   {
-    id: 10,
+    id: 11,
     title: "Article Webview",
     subtitle: "Rich Editorial & Publication Reader",
     date: "Sep 2022 – Nov 2022",
@@ -640,7 +662,7 @@ export const projects = [
     webapp: "https://article.muslimbangla.com/",
   },
   {
-    id: 11,
+    id: 12,
     title: "Lecture Webview",
     subtitle: "Audio/Video Streaming Companion Reader",
     date: "Dec 2022 – Feb 2023",
@@ -655,7 +677,7 @@ export const projects = [
     webapp: "https://lecture.muslimbangla.com/",
   },
   {
-    id: 12,
+    id: 13,
     title: "Masail Webview",
     subtitle: "Scholarly Rulings & Indexed Knowledge Base",
     date: "Jun 2022 – Aug 2022",
@@ -670,7 +692,7 @@ export const projects = [
     webapp: "https://masail.muslimbangla.com/",
   },
   {
-    id: 13,
+    id: 14,
     title: "Muslim Dawah Admin API",
     subtitle: "Secure API Services & Automated Notifications",
     date: "Jan 2023 – Oct 2023",
