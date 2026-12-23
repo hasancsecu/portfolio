@@ -608,7 +608,7 @@ export const projects = [
     category: "fullstack",
     featured: true,
     stats: "Full-Stack ERP & RBAC",
-    github: "https://github.com/hasancsecu/n-rahman-erp",
+    github: "https://gitlab.com/hasan.sourav.se/n-rahman-erp",
     webapp: "https://n-rahman-erp.vercel.app/",
   },
   {
